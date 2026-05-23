@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		D157B4E12F9CBCFF00EE6DB7 /* AGENTS.md in Resources */ = {isa = PBXBuildFile; fileRef = D157B4E02F9CBCFF00EE6DB7 /* AGENTS.md */; };
 		D157B8D22FABEB5200EE6DB7 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = D157B8D12FABEB5200EE6DB7 /* Kingfisher */; };
 		D157BE172FACE21000EE6DB7 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = D157BE162FACE21000EE6DB7 /* Lottie */; };
 		D15C8C002F5974C900BF98F3 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = D15C8BFF2F5974C900BF98F3 /* RevenueCat */; };
@@ -21,7 +20,6 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		D157B4E02F9CBCFF00EE6DB7 /* AGENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AGENTS.md; sourceTree = "<group>"; };
 		D15C8C0B2F59760900BF98F3 /* _UIViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = _UIViewController.swift; sourceTree = "<group>"; };
 		D15C8C122F5976E300BF98F3 /* _UIApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = _UIApplication.swift; sourceTree = "<group>"; };
 		F21718962CCE9F32001FD4DF /* UIColor+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Extension.swift"; sourceTree = "<group>"; };
@@ -108,7 +106,6 @@
 			children = (
 				F248EC312CCD32CE00325276 /* PhotoEditor */,
 				F248EC302CCD32CE00325276 /* Products */,
-				D157B4E02F9CBCFF00EE6DB7 /* AGENTS.md */,
 			);
 			sourceTree = "<group>";
 		};
@@ -233,7 +230,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D157B4E12F9CBCFF00EE6DB7 /* AGENTS.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
