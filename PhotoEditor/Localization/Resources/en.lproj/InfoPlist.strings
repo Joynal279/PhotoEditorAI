@@ -1,0 +1,6 @@
+/*
+  InfoPlist.strings — English (default)
+  Home-screen label shown under the app icon.
+*/
+"CFBundleDisplayName" = "Photo Editor";
+"CFBundleName"        = "Photo Editor";

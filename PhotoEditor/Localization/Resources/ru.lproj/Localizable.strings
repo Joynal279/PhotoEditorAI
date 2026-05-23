@@ -1,0 +1,285 @@
+/*
+  Localizable.strings — Russian (Русский)
+  PhotoEditor
+*/
+
+// MARK: - Common
+"common.ok"                         = "ОК";
+"common.cancel"                     = "Отмена";
+"common.done"                       = "Готово";
+"common.save"                       = "Сохранить";
+"common.share"                      = "Поделиться";
+"common.download"                   = "Скачать";
+"common.try_again"                  = "Повторить";
+"common.retry"                      = "Повторить";
+"common.next"                       = "Далее";
+"common.success"                    = "Готово";
+"common.settings"                   = "Настройки";
+"common.permission_required"        = "Требуется разрешение";
+"common.photo_permission_message"   = "Разрешите доступ к фото в Настройках, чтобы использовать эту функцию.";
+"common.generate_coin_message"      = "Генерация изображения расходует монеты. Купите их сейчас.";
+"common.no_internet"                = "Нет подключения к интернету";
+"common.no_internet_title"          = "Проверьте подключение к интернету";
+"common.data_not_available"         = "Данные недоступны.";
+"common.coming_soon"                = "Скоро";
+"common.quality"                    = "Качество";
+"common.choose_image_size"          = "Выберите размер изображения:";
+"common.original_photo"             = "Оригинальное фото";
+"common.generated_photo"            = "Созданное фото";
+"common.prompt"                     = "Запрос";
+"common.choose_art_style"           = "Выберите художественный стиль:";
+"common.style"                      = "Стиль";
+
+// MARK: - Tab Bar
+"tab_bar.home"                      = "Главная";
+"tab_bar.discover"                  = "Обзор";
+"tab_bar.community"                 = "Сообщество";
+"tab_bar.settings"                  = "Настройки";
+
+// MARK: - Settings
+"settings.title"                    = "Настройки";
+"settings.general"                  = "Основные";
+"settings.applications"             = "Приложения";
+"settings.tell_a_friend"            = "Рассказать другу";
+"settings.rate_us"                  = "Оценить нас";
+"settings.contact_us"               = "Связаться с нами";
+"settings.terms"                    = "Условия использования";
+"settings.privacy"                  = "Политика конфиденциальности";
+"settings.be_premium"               = "Стать Premium";
+"settings.be_premium_description"   = "Станьте пользователем Premium и получите доступ к эксклюзивным функциям, неограниченному использованию и лучшему опыту в приложении. Перейдите на Premium, чтобы открыть расширенные возможности и наслаждаться всем, что предлагает приложение.";
+"settings.unlock_all"               = "Открыть все функции";
+"settings.mail_not_found_title"     = "Приложение Mail не найдено";
+"settings.mail_not_found_message"   = "Настройте учётную запись электронной почты, чтобы отправлять запросы в поддержку.";
+"settings.language"                 = "Язык";
+"settings.language_system"          = "По умолчанию системы";
+
+// MARK: - Home
+"home.photo_edit"                   = "Редактировать фото";
+"home.crop_photo"                   = "Обрезать фото";
+"home.collage_photo"                = "Коллаж из фотографий";
+"home.ai_gen"                       = "ИИ-генерация";
+"home.try"                          = "Попробовать";
+"home.coin_format"                  = "%lld монет";
+"home.trending"                     = "В тренде";
+"home.see_all"                      = "Показать все";
+
+// MARK: - Onboarding
+"onboard.slide1_title"              = "Простое и удобное редактирование фото";
+"onboard.slide1_description"        = "Улучшайте снимки за секунды с умными инструментами для чистого и быстрого редактирования.";
+"onboard.slide2_title"              = "Применяйте ИИ-эффекты в стиле иллюстраций";
+"onboard.slide2_description"        = "Превращайте повседневные фото в яркие визуалы с креативными стилями на основе ИИ.";
+"onboard.slide3_title"              = "Меняйте и настраивайте";
+"onboard.slide3_description"        = "Точно подстраивайте кадрирование, баланс и детали простыми и естественными инструментами.";
+"onboard.slide4_title"              = "Кожа, детали и фильтры";
+"onboard.slide4_description"        = "Персонализируйте каждое фото выразительными наложениями, улучшениями и пресетами фильтров.";
+"onboard.slide5_title"              = "Уверенно примеряйте образы";
+"onboard.slide5_description"        = "Всё, что нужно для красивого редактирования фото, собрано в одном месте.";
+"onboard.next"                      = "Далее";
+"onboard.get_started"               = "Начать";
+"onboard.terms_agreement"           = "Нажимая **Начать**, вы соглашаетесь с нашей [Политикой конфиденциальности](sentinel://privacy) и [Условиями](sentinel://terms).";
+
+// MARK: - Discover
+"discover.explore_tools"            = "Исследовать инструменты";
+"discover.header_part1"             = "Что вы";
+"discover.header_part2"             = "создадите";
+"discover.header_part3"             = "сегодня?";
+"discover.search_placeholder"       = "Искать инструменты";
+
+// MARK: - Discover Tool Cells
+"discover.tool.ai_image_editor.title"        = "ИИ-редактор изображений";
+"discover.tool.ai_image_editor.subtitle"     = "Умная ретушь и правка";
+"discover.tool.ai_image_generator.title"     = "ИИ-генератор изображений";
+"discover.tool.ai_image_generator.subtitle"  = "Текст в изображение";
+"discover.tool.ai_photo_style.title"         = "ИИ-стиль фото";
+"discover.tool.ai_photo_style.subtitle"      = "Рестайлинг за секунды";
+"discover.tool.ai_mockup_generator.title"    = "ИИ-генератор макетов";
+"discover.tool.ai_mockup_generator.subtitle" = "Макеты товаров";
+"discover.tool.image_upscaler.title"         = "Апскейлер изображений";
+"discover.tool.image_upscaler.subtitle"      = "До ×4 разрешения";
+"discover.tool.background_remover.title"     = "Удаление фона";
+"discover.tool.background_remover.subtitle"  = "Вырезка одним тапом";
+"discover.tool.ai_logo_creator.title"        = "ИИ-создатель логотипов";
+"discover.tool.ai_logo_creator.subtitle"     = "Бренд за минуты";
+
+// MARK: - Tool Actions
+"tool.action.generate"              = "Создать";
+"tool.action.generating"            = "Создание...";
+"tool.action.try_it"                = "Попробовать!";
+"tool.action.reset"                 = "Сбросить";
+"tool.action.upload"                = "Загрузить";
+"tool.action.change_photo"          = "Сменить фото";
+
+// MARK: - Art Style
+"tool.art_style.realistic"          = "Реалистичный";
+"tool.art_style.illustration"       = "Иллюстрация";
+"tool.art_style.3d_render"          = "3D-рендер";
+"tool.art_style.anime"              = "Аниме";
+"tool.art_style.abstract"           = "Абстрактный";
+
+// MARK: - Image Size
+"tool.image_size.square"            = "Квадрат";
+"tool.image_size.landscape"         = "Горизонтальный";
+"tool.image_size.portrait"          = "Вертикальный";
+"tool.image_size.square_2k"         = "Квадрат 2K";
+"tool.image_size.landscape_2k"      = "Горизонтальный 2K";
+"tool.image_size.landscape_4k"      = "Горизонтальный 4K";
+"tool.image_size.portrait_4k"       = "Вертикальный 4K";
+
+// MARK: - Image Quality
+"tool.quality.low"                  = "Низкое";
+"tool.quality.medium"               = "Среднее";
+"tool.quality.high"                 = "Высокое";
+
+// MARK: - Option Row Labels
+"tool.option.object"                = "Объект";
+"tool.option.background"            = "Фон";
+"tool.option.lighting"              = "Освещение";
+"tool.option.focus"                 = "Фокус";
+
+// MARK: - Object Choice
+"tool.object.default"               = "По умолчанию";
+"tool.object.people"                = "Люди";
+"tool.object.animal"                = "Животное";
+"tool.object.nature_scenery"        = "Природа/Пейзаж";
+"tool.object.object"                = "Объект";
+"tool.object.architecture"          = "Архитектура";
+
+// MARK: - Background Choice
+"tool.background.default"           = "По умолчанию";
+"tool.background.plain"             = "Простой";
+"tool.background.animal"            = "Животное";
+"tool.background.nature_scenery"    = "Природа/Пейзаж";
+"tool.background.object"            = "Объект";
+"tool.background.architecture"      = "Архитектура";
+
+// MARK: - Lighting Choice
+"tool.lighting.default"             = "По умолчанию";
+"tool.lighting.warm_tones"          = "Тёплые тона";
+"tool.lighting.cool_tones"          = "Холодные тона";
+"tool.lighting.monochrome"          = "Монохром";
+"tool.lighting.natural"             = "Естественный";
+
+// MARK: - Focus Choice
+"tool.focus.default"                = "По умолчанию";
+"tool.focus.blurred_background"     = "Размытый фон";
+"tool.focus.highly_detailed"        = "Высокая детализация";
+
+// MARK: - Logo Style
+"tool.logo_style.abstract"          = "Абстрактный";
+"tool.logo_style.flashy"            = "Яркий";
+"tool.logo_style.minimal"           = "Минимальный";
+"tool.logo_style.modern"            = "Современный";
+"tool.logo_style.playful"           = "Игривый";
+"tool.logo_style.tech"              = "Технологичный";
+
+// MARK: - Color Labels
+"tool.color.primary"                = "Основной цвет";
+"tool.color.background"             = "Цвет фона";
+
+// MARK: - AI Logo Creator
+"ai_logo.title"                     = "Создатель логотипов ИИ";
+"ai_logo.placeholder"               = "Сгенерированный логотип появится здесь";
+"ai_logo.prompt_optional"           = "Запрос (необязательно):";
+"ai_logo.prompt_hint"               = "Опишите свой логотип (например, современный логотип технологической компании с ракетой).";
+
+// MARK: - AI Photo Style
+"ai_photo_style.title"              = "ИИ-стиль фото";
+"ai_photo_style.empty_title"        = "Загрузите фото для рестайлинга";
+"ai_photo_style.empty_hint"         = "Нажмите здесь, чтобы выбрать фото из галереи. Стилизованное изображение появится здесь.";
+
+// MARK: - AI Image Generator (Text to Image)
+"ai_image_gen.title"                = "Текст в изображение";
+"ai_image_gen.info_format"          = "Сгенерированное изображение появится здесь. Каждое изображение стоит %lld монет.";
+"ai_image_gen.explain_photo"        = "Опишите своё фото";
+
+// MARK: - AI Mockup Generator
+"ai_mockup.title"                   = "Генератор макетов ИИ";
+"ai_mockup.empty_title"             = "Загрузите фото товара";
+"ai_mockup.empty_hint"              = "Нажмите здесь, чтобы выбрать изображение товара из галереи. Макет появится здесь.";
+
+// MARK: - Image Upscaler
+"image_upscaler.title"              = "Апскейлер изображений";
+"image_upscaler.empty_title"        = "Загрузите изображение для увеличения";
+"image_upscaler.empty_hint"         = "Нажмите здесь, чтобы выбрать фото из галереи. Улучшенное изображение появится здесь.";
+
+// MARK: - Background Remover
+"bg_remover.title"                  = "Удаление фона";
+"bg_remover.empty_title"            = "Загрузите изображение, чтобы удалить фон";
+"bg_remover.empty_hint"             = "Нажмите здесь, чтобы выбрать фото из галереи. Вырезанное изображение появится здесь.";
+
+// MARK: - AI Image Editor
+"ai_image_editor.title"             = "Редактировать изображение";
+"ai_image_editor.empty_title"       = "Загрузите изображение для редактирования";
+"ai_image_editor.empty_hint"        = "Нажмите здесь, чтобы выбрать фото из галереи. Отредактированное изображение появится здесь.";
+"ai_image_editor.explain_edit"      = "Опишите правку";
+"ai_image_editor.edit_hint"         = "Опишите, как вы хотите отредактировать загруженное изображение.";
+
+// MARK: - Inspire
+"inspire.video_unavailable"         = "Видео недоступно";
+
+// MARK: - Spotlight
+"spotlight.try_style"               = "Попробовать этот стиль";
+
+// MARK: - Community
+"community.active_now_format"       = "Сейчас активны %lld";
+"community.copy"                    = "Копировать";
+"community.remix"                   = "Ремикс";
+"community.retry"                   = "Повторить";
+"community.prompt"                  = "Запрос";
+
+// MARK: - Post
+"post.new_post"                     = "Новая публикация";
+"post.share"                        = "Поделиться";
+"post.prompt_placeholder"           = "Опишите запрос, который использовали для создания этого изображения";
+"post.upload_gallery"               = "Загрузить из галереи";
+"post.upload_hint"                  = "PNG, JPG до 20 МБ";
+"post.replace"                      = "Заменить";
+"post.tags_placeholder"             = "Добавьте теги (например: киберпанк, портрет)";
+"post.select_tags"                  = "Выбрать теги";
+
+// MARK: - Coin
+"coin.buy_coins"                    = "Купить монеты";
+"coin.current_balance"              = "Текущий баланс";
+"coin.amount_format"                = "%lld монет";
+"coin.power_up_with"                = "Усильтесь с";
+"coin.coins"                        = "монеты";
+"coin.use_coins_description"        = "Используйте монеты для генерации, увеличения и стилизации работ.";
+"coin.expiry_note"                  = "Срок действия монет не ограничен. Пользователи Premium могут использовать их в любое время, пока активна подписка.";
+
+// MARK: - Quick Access — Filters
+"quick_filters.title"               = "Фильтры";
+"quick_filters.strength"            = "Сила фильтра";
+
+// MARK: - Quick Access — Tune
+"quick_tune.title"                  = "Настройка";
+"quick_tune.reset_all"              = "Сбросить все";
+
+// MARK: - Editor
+"editor.title"                      = "Редактировать фото";
+"editor.image_saved_message"        = "Изображение сохранено в галерею!";
+
+// MARK: - Editor Toolbar Tools
+"editor.tool.filters"               = "Фильтры";
+"editor.tool.crop"                  = "Обрезка";
+"editor.tool.text"                  = "Текст";
+"editor.tool.contrast"              = "Контраст";
+"editor.tool.blur_pixel"            = "Размытие&Пиксели";
+"editor.tool.stickers"              = "Стикеры";
+"editor.tool.replace"               = "Заменить";
+"editor.tool.rotate"                = "Повернуть";
+"editor.tool.flip"                  = "Перевернуть";
+"editor.tool.mirror"                = "Зеркало";
+
+// MARK: - Tune Adjustments
+"tune.brightness"                   = "Яркость";
+"tune.saturation"                   = "Насыщенность";
+"tune.contrast"                     = "Контраст";
+
+// MARK: - Retry
+"retry.title"                       = "Повторить";
+"retry.generated_placeholder"       = "Сгенерированное изображение появится здесь.";
+
+// MARK: - Try Style
+"try_style.title"                   = "Попробовать стиль";
+"try_style.empty_title"             = "Загрузите фото для рестайлинга";
+"try_style.empty_hint"              = "Нажмите здесь, чтобы выбрать фото из галереи. Стилизованное изображение появится здесь.";

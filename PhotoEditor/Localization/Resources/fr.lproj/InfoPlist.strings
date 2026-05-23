@@ -1,0 +1,5 @@
+/*
+  InfoPlist.strings — French
+*/
+"CFBundleDisplayName" = "Éditeur Photo";
+"CFBundleName"        = "Éditeur Photo";

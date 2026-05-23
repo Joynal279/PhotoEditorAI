@@ -1,0 +1,544 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D157B4E12F9CBCFF00EE6DB7 /* AGENTS.md in Resources */ = {isa = PBXBuildFile; fileRef = D157B4E02F9CBCFF00EE6DB7 /* AGENTS.md */; };
+		D157B8D22FABEB5200EE6DB7 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = D157B8D12FABEB5200EE6DB7 /* Kingfisher */; };
+		D157BE172FACE21000EE6DB7 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = D157BE162FACE21000EE6DB7 /* Lottie */; };
+		D15C8C002F5974C900BF98F3 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = D15C8BFF2F5974C900BF98F3 /* RevenueCat */; };
+		D15C8C022F5974C900BF98F3 /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = D15C8C012F5974C900BF98F3 /* RevenueCatUI */; };
+		D15C8C0C2F59760900BF98F3 /* _UIViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D15C8C0B2F59760900BF98F3 /* _UIViewController.swift */; };
+		D15C8C132F5976E300BF98F3 /* _UIApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = D15C8C122F5976E300BF98F3 /* _UIApplication.swift */; };
+		D177D8882FB5115A00FF3945 /* SignalRClient in Frameworks */ = {isa = PBXBuildFile; productRef = D177D8872FB5115A00FF3945 /* SignalRClient */; };
+		F21718972CCE9F32001FD4DF /* UIColor+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = F21718962CCE9F32001FD4DF /* UIColor+Extension.swift */; };
+		F21718992CCE9F63001FD4DF /* CGFloat+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = F21718982CCE9F63001FD4DF /* CGFloat+Extension.swift */; };
+		F248EC332CCD32CE00325276 /* PhotoEditorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F248EC322CCD32CE00325276 /* PhotoEditorApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D157B4E02F9CBCFF00EE6DB7 /* AGENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AGENTS.md; sourceTree = "<group>"; };
+		D15C8C0B2F59760900BF98F3 /* _UIViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = _UIViewController.swift; sourceTree = "<group>"; };
+		D15C8C122F5976E300BF98F3 /* _UIApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = _UIApplication.swift; sourceTree = "<group>"; };
+		F21718962CCE9F32001FD4DF /* UIColor+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Extension.swift"; sourceTree = "<group>"; };
+		F21718982CCE9F63001FD4DF /* CGFloat+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CGFloat+Extension.swift"; sourceTree = "<group>"; };
+		F21718C12CCEA5E8001FD4DF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F248EC2F2CCD32CE00325276 /* PhotoEditor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoEditor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F248EC322CCD32CE00325276 /* PhotoEditorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoEditorApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D157B75D2FAA555C00EE6DB7 /* Discover */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Discover; sourceTree = "<group>"; };
+		D157B8152FAA558500EE6DB7 /* Settings */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Settings; sourceTree = "<group>"; };
+		D157B83D2FAA559500EE6DB7 /* TabBar */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = TabBar; sourceTree = "<group>"; };
+		D157B8662FAA559A00EE6DB7 /* Manager */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Manager; sourceTree = "<group>"; };
+		D157B8922FAA55AD00EE6DB7 /* Utilities */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Utilities; sourceTree = "<group>"; };
+		D157B8B22FAA55B800EE6DB7 /* Resources */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Resources; sourceTree = "<group>"; };
+		D157B8C12FAA55BB00EE6DB7 /* Config */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Config; sourceTree = "<group>"; };
+		D157B8C42FAA55BF00EE6DB7 /* Preview Content */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Preview Content"; sourceTree = "<group>"; };
+		D157BC092FAC7E1500EE6DB7 /* Service */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Service; sourceTree = "<group>"; };
+		D157BC592FACBAC000EE6DB7 /* Community */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Community; sourceTree = "<group>"; };
+		D161599E2FC1B49700C2BC42 /* Home */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Home; sourceTree = "<group>"; };
+		D177D66D2FB4C06700FF3945 /* AppSettings */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = AppSettings; sourceTree = "<group>"; };
+		D1A0CA012FBA000100EE6DB7 /* Localization */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Localization; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F248EC2C2CCD32CE00325276 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D157B8D22FABEB5200EE6DB7 /* Kingfisher in Frameworks */,
+				D15C8C022F5974C900BF98F3 /* RevenueCatUI in Frameworks */,
+				D15C8C002F5974C900BF98F3 /* RevenueCat in Frameworks */,
+				D157BE172FACE21000EE6DB7 /* Lottie in Frameworks */,
+				D177D8882FB5115A00FF3945 /* SignalRClient in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F21718932CCE9E71001FD4DF /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				F248EC322CCD32CE00325276 /* PhotoEditorApp.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		F21718942CCE9EAF001FD4DF /* Supports */ = {
+			isa = PBXGroup;
+			children = (
+				D157B8922FAA55AD00EE6DB7 /* Utilities */,
+				F21718952CCE9EBD001FD4DF /* Extension */,
+			);
+			path = Supports;
+			sourceTree = "<group>";
+		};
+		F21718952CCE9EBD001FD4DF /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				F21718962CCE9F32001FD4DF /* UIColor+Extension.swift */,
+				F21718982CCE9F63001FD4DF /* CGFloat+Extension.swift */,
+				D15C8C0B2F59760900BF98F3 /* _UIViewController.swift */,
+				D15C8C122F5976E300BF98F3 /* _UIApplication.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		F21718C42CCEB0BF001FD4DF /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D177D66D2FB4C06700FF3945 /* AppSettings */,
+				D161599E2FC1B49700C2BC42 /* Home */,
+				D157BC592FACBAC000EE6DB7 /* Community */,
+				D157B75D2FAA555C00EE6DB7 /* Discover */,
+				D157B8152FAA558500EE6DB7 /* Settings */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		F248EC262CCD32CE00325276 = {
+			isa = PBXGroup;
+			children = (
+				F248EC312CCD32CE00325276 /* PhotoEditor */,
+				F248EC302CCD32CE00325276 /* Products */,
+				D157B4E02F9CBCFF00EE6DB7 /* AGENTS.md */,
+			);
+			sourceTree = "<group>";
+		};
+		F248EC302CCD32CE00325276 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F248EC2F2CCD32CE00325276 /* PhotoEditor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F248EC312CCD32CE00325276 /* PhotoEditor */ = {
+			isa = PBXGroup;
+			children = (
+				D1A0CA012FBA000100EE6DB7 /* Localization */,
+				D157B8C12FAA55BB00EE6DB7 /* Config */,
+				D157BC092FAC7E1500EE6DB7 /* Service */,
+				D157B8662FAA559A00EE6DB7 /* Manager */,
+				F21718C12CCEA5E8001FD4DF /* Info.plist */,
+				F21718932CCE9E71001FD4DF /* Root */,
+				D157B83D2FAA559500EE6DB7 /* TabBar */,
+				F21718C42CCEB0BF001FD4DF /* Core */,
+				F21718942CCE9EAF001FD4DF /* Supports */,
+				D157B8B22FAA55B800EE6DB7 /* Resources */,
+				D157B8C42FAA55BF00EE6DB7 /* Preview Content */,
+			);
+			path = PhotoEditor;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F248EC2E2CCD32CE00325276 /* PhotoEditor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F248EC3D2CCD32CF00325276 /* Build configuration list for PBXNativeTarget "PhotoEditor" */;
+			buildPhases = (
+				F248EC2B2CCD32CE00325276 /* Sources */,
+				F248EC2C2CCD32CE00325276 /* Frameworks */,
+				F248EC2D2CCD32CE00325276 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D157B75D2FAA555C00EE6DB7 /* Discover */,
+				D157B8152FAA558500EE6DB7 /* Settings */,
+				D157B83D2FAA559500EE6DB7 /* TabBar */,
+				D157B8662FAA559A00EE6DB7 /* Manager */,
+				D157B8922FAA55AD00EE6DB7 /* Utilities */,
+				D157B8B22FAA55B800EE6DB7 /* Resources */,
+				D157B8C12FAA55BB00EE6DB7 /* Config */,
+				D157B8C42FAA55BF00EE6DB7 /* Preview Content */,
+				D157BC092FAC7E1500EE6DB7 /* Service */,
+				D157BC592FACBAC000EE6DB7 /* Community */,
+				D161599E2FC1B49700C2BC42 /* Home */,
+				D177D66D2FB4C06700FF3945 /* AppSettings */,
+				D1A0CA012FBA000100EE6DB7 /* Localization */,
+			);
+			name = PhotoEditor;
+			packageProductDependencies = (
+				D15C8BFF2F5974C900BF98F3 /* RevenueCat */,
+				D15C8C012F5974C900BF98F3 /* RevenueCatUI */,
+				D157B8D12FABEB5200EE6DB7 /* Kingfisher */,
+				D157BE162FACE21000EE6DB7 /* Lottie */,
+				D177D8872FB5115A00FF3945 /* SignalRClient */,
+			);
+			productName = PhotoEditor;
+			productReference = F248EC2F2CCD32CE00325276 /* PhotoEditor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F248EC272CCD32CE00325276 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					F248EC2E2CCD32CE00325276 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = F248EC2A2CCD32CE00325276 /* Build configuration list for PBXProject "PhotoEditor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ar,
+				fr,
+				de,
+				it,
+				ja,
+				ko,
+				"pt-BR",
+				ru,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = F248EC262CCD32CE00325276;
+			packageReferences = (
+				D15C8BFE2F5974C900BF98F3 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+				D157B8D02FABEB5200EE6DB7 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				D157BE152FACE21000EE6DB7 /* XCRemoteSwiftPackageReference "lottie-ios" */,
+				D177D8862FB5115A00FF3945 /* XCRemoteSwiftPackageReference "signalr-client-swift" */,
+			);
+			productRefGroup = F248EC302CCD32CE00325276 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F248EC2E2CCD32CE00325276 /* PhotoEditor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F248EC2D2CCD32CE00325276 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D157B4E12F9CBCFF00EE6DB7 /* AGENTS.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F248EC2B2CCD32CE00325276 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D15C8C132F5976E300BF98F3 /* _UIApplication.swift in Sources */,
+				F248EC332CCD32CE00325276 /* PhotoEditorApp.swift in Sources */,
+				F21718972CCE9F32001FD4DF /* UIColor+Extension.swift in Sources */,
+				D15C8C0C2F59760900BF98F3 /* _UIViewController.swift in Sources */,
+				F21718992CCE9F63001FD4DF /* CGFloat+Extension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F248EC3B2CCD32CF00325276 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F248EC3C2CCD32CF00325276 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F248EC3E2CCD32CF00325276 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PhotoEditor/PhotoEditor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.1;
+				DEVELOPMENT_ASSET_PATHS = "\"PhotoEditor/Preview Content\"";
+				DEVELOPMENT_TEAM = 26FBHFDPPU;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhotoEditor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Photo Editor";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Allow saving edited photos to your Photos library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow selecting photos from your library to edit and share.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joynal.PhotoEditor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F248EC3F2CCD32CF00325276 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PhotoEditor/PhotoEditor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.1;
+				DEVELOPMENT_ASSET_PATHS = "\"PhotoEditor/Preview Content\"";
+				DEVELOPMENT_TEAM = 26FBHFDPPU;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhotoEditor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Photo Editor";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Allow saving edited photos to your Photos library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow selecting photos from your library to edit and share.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joynal.PhotoEditor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F248EC2A2CCD32CE00325276 /* Build configuration list for PBXProject "PhotoEditor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F248EC3B2CCD32CF00325276 /* Debug */,
+				F248EC3C2CCD32CF00325276 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F248EC3D2CCD32CF00325276 /* Build configuration list for PBXNativeTarget "PhotoEditor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F248EC3E2CCD32CF00325276 /* Debug */,
+				F248EC3F2CCD32CF00325276 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D157B8D02FABEB5200EE6DB7 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.9.0;
+			};
+		};
+		D157BE152FACE21000EE6DB7 /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.6.0;
+			};
+		};
+		D15C8BFE2F5974C900BF98F3 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios-spm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.60.0;
+			};
+		};
+		D177D8862FB5115A00FF3945 /* XCRemoteSwiftPackageReference "signalr-client-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/dotnet/signalr-client-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D157B8D12FABEB5200EE6DB7 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D157B8D02FABEB5200EE6DB7 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		D157BE162FACE21000EE6DB7 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D157BE152FACE21000EE6DB7 /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+		D15C8BFF2F5974C900BF98F3 /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D15C8BFE2F5974C900BF98F3 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCat;
+		};
+		D15C8C012F5974C900BF98F3 /* RevenueCatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D15C8BFE2F5974C900BF98F3 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCatUI;
+		};
+		D177D8872FB5115A00FF3945 /* SignalRClient */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D177D8862FB5115A00FF3945 /* XCRemoteSwiftPackageReference "signalr-client-swift" */;
+			productName = SignalRClient;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F248EC272CCD32CE00325276 /* Project object */;
+}

@@ -1,0 +1,5 @@
+/*
+  InfoPlist.strings — Chinese (Simplified)
+*/
+"CFBundleDisplayName" = "照片编辑器";
+"CFBundleName"        = "照片编辑器";

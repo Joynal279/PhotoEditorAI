@@ -1,0 +1,286 @@
+/*
+  Localizable.strings — Japanese (日本語)
+  PhotoEditor
+*/
+
+// MARK: - Common
+"common.ok"                         = "OK";
+"common.cancel"                     = "キャンセル";
+"common.done"                       = "完了";
+"common.save"                       = "保存";
+"common.share"                      = "共有";
+"common.download"                   = "ダウンロード";
+"common.try_again"                  = "もう一度試す";
+"common.retry"                      = "再試行";
+"common.next"                       = "次へ";
+"common.success"                    = "成功";
+"common.settings"                   = "設定";
+"common.permission_required"        = "権限が必要です";
+"common.photo_permission_message"   = "この機能を使うには、設定で写真へのアクセスを許可してください。";
+"common.generate_coin_message"      = "画像の生成にはコインが必要です。今すぐ購入しましょう。";
+"common.no_internet"                = "インターネットに接続されていません";
+"common.no_internet_title"          = "インターネット接続を確認してください";
+"common.data_not_available"         = "データを取得できません。";
+"common.coming_soon"                = "近日公開";
+"common.quality"                    = "画質";
+"common.choose_image_size"          = "画像サイズを選択:";
+"common.original_photo"             = "元の写真";
+"common.generated_photo"            = "生成された写真";
+"common.prompt"                     = "プロンプト";
+"common.choose_art_style"           = "アートスタイルを選択:";
+"common.style"                      = "スタイル";
+
+// MARK: - Tab Bar
+"tab_bar.home"                      = "ホーム";
+"tab_bar.discover"                  = "見つける";
+"tab_bar.community"                 = "コミュニティ";
+"tab_bar.settings"                  = "設定";
+
+// MARK: - Settings
+"settings.title"                    = "設定";
+"settings.general"                  = "一般";
+"settings.applications"             = "アプリケーション";
+"settings.tell_a_friend"            = "友だちに教える";
+"settings.rate_us"                  = "評価する";
+"settings.contact_us"               = "お問い合わせ";
+"settings.terms"                    = "利用規約";
+"settings.privacy"                  = "プライバシーポリシー";
+"settings.be_premium"               = "プレミアムになる";
+"settings.be_premium_description"   = "プレミアム会員になると、限定機能・無制限利用・最高のアプリ体験が手に入ります。プレミアムにアップグレードして、高度な機能を解放し、アプリのすべてをお楽しみください。";
+"settings.unlock_all"               = "すべての機能を解放";
+"settings.mail_not_found_title"     = "メールアプリが見つかりません";
+"settings.mail_not_found_message"   = "サポートに連絡するには、メールアカウントを設定してください。";
+"settings.language"                 = "言語";
+"settings.language_system"          = "システムの既定";
+
+// MARK: - Home
+"home.photo_edit"                   = "写真を編集";
+"home.crop_photo"                   = "写真を切り抜く";
+"home.collage_photo"                = "コラージュ写真";
+
+"home.ai_gen"                       = "AI生成";
+"home.try"                          = "試す";
+"home.coin_format"                  = "%lld コイン";
+"home.trending"                     = "トレンド";
+"home.see_all"                      = "すべて見る";
+
+// MARK: - Onboarding
+"onboard.slide1_title"              = "かんたん・らくらく写真編集";
+"onboard.slide1_description"        = "スマートなツールで、写真を数秒できれいに、すばやく編集できます。";
+"onboard.slide2_title"              = "イラスト風AIエフェクトを適用";
+"onboard.slide2_description"        = "AIによるクリエイティブなスタイルで、毎日の写真を特別なビジュアルに。";
+"onboard.slide3_title"              = "スワップして調整";
+"onboard.slide3_description"        = "構図、バランス、ディテールをシンプルで自然な操作で微調整できます。";
+"onboard.slide4_title"              = "肌補正、ディテール、フィルター";
+"onboard.slide4_description"        = "表現力豊かなオーバーレイ、強調、ディテールプリセットで写真を自分らしくカスタマイズ。";
+"onboard.slide5_title"              = "自信を持って着こなしを試す";
+"onboard.slide5_description"        = "美しい写真を編集するために必要なものが、すべてここに揃っています。";
+"onboard.next"                      = "次へ";
+"onboard.get_started"               = "はじめる";
+"onboard.terms_agreement"           = "**はじめる**をタップすると、[プライバシー](sentinel://privacy)と[利用規約](sentinel://terms)に同意したものとみなされます。";
+
+// MARK: - Discover
+"discover.explore_tools"            = "ツールを探す";
+"discover.header_part1"             = "あなたは";
+"discover.header_part2"             = "つくります";
+"discover.header_part3"             = "今日は何を？";
+"discover.search_placeholder"       = "ツールを検索";
+
+// MARK: - Discover Tool Cells
+"discover.tool.ai_image_editor.title"        = "AI画像エディタ";
+"discover.tool.ai_image_editor.subtitle"     = "スマートにレタッチ・編集";
+"discover.tool.ai_image_generator.title"     = "AI画像ジェネレーター";
+"discover.tool.ai_image_generator.subtitle"  = "テキストから画像へ";
+"discover.tool.ai_photo_style.title"         = "AIフォトスタイル";
+"discover.tool.ai_photo_style.subtitle"      = "数秒でスタイル変更";
+"discover.tool.ai_mockup_generator.title"    = "AIモックアップ生成";
+"discover.tool.ai_mockup_generator.subtitle" = "プロダクトモックアップ";
+"discover.tool.image_upscaler.title"         = "画像アップスケーラー";
+"discover.tool.image_upscaler.subtitle"      = "最大4倍の解像度";
+"discover.tool.background_remover.title"     = "背景除去";
+"discover.tool.background_remover.subtitle"  = "ワンタップで切り抜き";
+"discover.tool.ai_logo_creator.title"        = "AIロゴクリエイター";
+"discover.tool.ai_logo_creator.subtitle"     = "ブランドを数分で";
+
+// MARK: - Tool Actions
+"tool.action.generate"              = "生成";
+"tool.action.generating"            = "生成中...";
+"tool.action.try_it"                = "試す!";
+"tool.action.reset"                 = "リセット";
+"tool.action.upload"                = "アップロード";
+"tool.action.change_photo"          = "写真を変更";
+
+// MARK: - Art Style
+"tool.art_style.realistic"          = "リアル";
+"tool.art_style.illustration"       = "イラスト";
+"tool.art_style.3d_render"          = "3Dレンダリング";
+"tool.art_style.anime"              = "アニメ";
+"tool.art_style.abstract"           = "抽象";
+
+// MARK: - Image Size
+"tool.image_size.square"            = "正方形";
+"tool.image_size.landscape"         = "横長";
+"tool.image_size.portrait"          = "縦長";
+"tool.image_size.square_2k"         = "2K 正方形";
+"tool.image_size.landscape_2k"      = "2K 横長";
+"tool.image_size.landscape_4k"      = "4K 横長";
+"tool.image_size.portrait_4k"       = "4K 縦長";
+
+// MARK: - Image Quality
+"tool.quality.low"                  = "低";
+"tool.quality.medium"               = "中";
+"tool.quality.high"                 = "高";
+
+// MARK: - Option Row Labels
+"tool.option.object"                = "被写体";
+"tool.option.background"            = "背景";
+"tool.option.lighting"              = "ライティング";
+"tool.option.focus"                 = "フォーカス";
+
+// MARK: - Object Choice
+"tool.object.default"               = "デフォルト";
+"tool.object.people"                = "人物";
+"tool.object.animal"                = "動物";
+"tool.object.nature_scenery"        = "自然/風景";
+"tool.object.object"                = "オブジェクト";
+"tool.object.architecture"          = "建築";
+
+// MARK: - Background Choice
+"tool.background.default"           = "デフォルト";
+"tool.background.plain"             = "シンプル";
+"tool.background.animal"            = "動物";
+"tool.background.nature_scenery"    = "自然/風景";
+"tool.background.object"            = "オブジェクト";
+"tool.background.architecture"      = "建築";
+
+// MARK: - Lighting Choice
+"tool.lighting.default"             = "デフォルト";
+"tool.lighting.warm_tones"          = "暖色";
+"tool.lighting.cool_tones"          = "寒色";
+"tool.lighting.monochrome"          = "モノクロ";
+"tool.lighting.natural"             = "自然光";
+
+// MARK: - Focus Choice
+"tool.focus.default"                = "デフォルト";
+"tool.focus.blurred_background"     = "背景ぼかし";
+"tool.focus.highly_detailed"        = "高精細";
+
+// MARK: - Logo Style
+"tool.logo_style.abstract"          = "アブストラクト";
+"tool.logo_style.flashy"            = "派手";
+"tool.logo_style.minimal"           = "ミニマル";
+"tool.logo_style.modern"            = "モダン";
+"tool.logo_style.playful"           = "ポップ";
+"tool.logo_style.tech"              = "テック";
+
+// MARK: - Color Labels
+"tool.color.primary"                = "メインカラー";
+"tool.color.background"             = "背景色";
+
+// MARK: - AI Logo Creator
+"ai_logo.title"                     = "AIロゴクリエイター";
+"ai_logo.placeholder"               = "生成されたロゴはここに表示されます";
+"ai_logo.prompt_optional"           = "プロンプト(任意):";
+"ai_logo.prompt_hint"               = "ロゴの説明を入力(例:ロケットをあしらったモダンなテック企業のロゴ)。";
+
+// MARK: - AI Photo Style
+"ai_photo_style.title"              = "AIフォトスタイル";
+"ai_photo_style.empty_title"        = "スタイルを変える写真をアップロード";
+"ai_photo_style.empty_hint"         = "ここをタップしてギャラリーから写真を選択。スタイル適用後の画像がここに表示されます。";
+
+// MARK: - AI Image Generator (Text to Image)
+"ai_image_gen.title"                = "テキストから画像";
+"ai_image_gen.info_format"          = "生成された画像はここに表示されます。1枚生成するのに %lld コインかかります。";
+"ai_image_gen.explain_photo"        = "写真を説明してください";
+
+// MARK: - AI Mockup Generator
+"ai_mockup.title"                   = "AIモックアップ生成";
+"ai_mockup.empty_title"             = "商品写真をアップロード";
+"ai_mockup.empty_hint"              = "ここをタップしてギャラリーから商品画像を選択。モックアップ結果がここに表示されます。";
+
+// MARK: - Image Upscaler
+"image_upscaler.title"              = "画像アップスケーラー";
+"image_upscaler.empty_title"        = "拡大する画像をアップロード";
+"image_upscaler.empty_hint"         = "ここをタップしてギャラリーから写真を選択。高解像度化された画像がここに表示されます。";
+
+// MARK: - Background Remover
+"bg_remover.title"                  = "背景除去";
+"bg_remover.empty_title"            = "背景を取り除く画像をアップロード";
+"bg_remover.empty_hint"             = "ここをタップしてギャラリーから写真を選択。切り抜かれた画像がここに表示されます。";
+
+// MARK: - AI Image Editor
+"ai_image_editor.title"             = "画像を編集";
+"ai_image_editor.empty_title"       = "編集する画像をアップロード";
+"ai_image_editor.empty_hint"        = "ここをタップしてギャラリーから写真を選択。編集後の画像がここに表示されます。";
+"ai_image_editor.explain_edit"      = "編集内容を説明";
+"ai_image_editor.edit_hint"         = "アップロードした画像をどのように編集したいかを記述してください。";
+
+// MARK: - Inspire
+"inspire.video_unavailable"         = "動画を再生できません";
+
+// MARK: - Spotlight
+"spotlight.try_style"               = "このスタイルを試す";
+
+// MARK: - Community
+"community.active_now_format"       = "現在アクティブ %lld人";
+"community.copy"                    = "コピー";
+"community.remix"                   = "リミックス";
+"community.retry"                   = "再試行";
+"community.prompt"                  = "プロンプト";
+
+// MARK: - Post
+"post.new_post"                     = "新しい投稿";
+"post.share"                        = "共有";
+"post.prompt_placeholder"           = "この画像の作成に使ったプロンプトを記入";
+"post.upload_gallery"               = "ギャラリーからアップロード";
+"post.upload_hint"                  = "PNG、JPG 最大20MB";
+"post.replace"                      = "差し替え";
+"post.tags_placeholder"             = "タグを追加(例:サイバーパンク、ポートレート)";
+"post.select_tags"                  = "タグを選択";
+
+// MARK: - Coin
+"coin.buy_coins"                    = "コインを購入";
+"coin.current_balance"              = "現在の残高";
+"coin.amount_format"                = "%lld コイン";
+"coin.power_up_with"                = "パワーアップ";
+"coin.coins"                        = "コイン";
+"coin.use_coins_description"        = "コインを使って生成・高解像度化・スタイル適用ができます。";
+"coin.expiry_note"                  = "コインに有効期限はありません。プレミアム会員は、サブスクリプションが有効な間いつでも使用できます。";
+
+// MARK: - Quick Access — Filters
+"quick_filters.title"               = "フィルター";
+"quick_filters.strength"            = "フィルターの強さ";
+
+// MARK: - Quick Access — Tune
+"quick_tune.title"                  = "調整";
+"quick_tune.reset_all"              = "すべてリセット";
+
+// MARK: - Editor
+"editor.title"                      = "写真を編集";
+"editor.image_saved_message"        = "ギャラリーに保存しました!";
+
+// MARK: - Editor Toolbar Tools
+"editor.tool.filters"               = "フィルター";
+"editor.tool.crop"                  = "切り抜き";
+"editor.tool.text"                  = "テキスト";
+"editor.tool.contrast"              = "コントラスト";
+"editor.tool.blur_pixel"            = "ぼかし&ピクセル";
+"editor.tool.stickers"              = "ステッカー";
+"editor.tool.replace"               = "差し替え";
+"editor.tool.rotate"                = "回転";
+"editor.tool.flip"                  = "反転";
+"editor.tool.mirror"                = "ミラー";
+
+// MARK: - Tune Adjustments
+"tune.brightness"                   = "明るさ";
+"tune.saturation"                   = "彩度";
+"tune.contrast"                     = "コントラスト";
+
+// MARK: - Retry
+"retry.title"                       = "再試行";
+"retry.generated_placeholder"       = "生成された画像はここに表示されます。";
+
+// MARK: - Try Style
+"try_style.title"                   = "スタイルを試す";
+"try_style.empty_title"             = "スタイルを変える写真をアップロード";
+"try_style.empty_hint"              = "ここをタップしてギャラリーから写真を選択。スタイル適用後の画像がここに表示されます。";

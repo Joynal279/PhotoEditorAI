@@ -1,0 +1,5 @@
+/*
+  InfoPlist.strings — Korean
+*/
+"CFBundleDisplayName" = "포토 에디터";
+"CFBundleName"        = "포토 에디터";

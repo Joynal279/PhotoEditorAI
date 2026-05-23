@@ -1,0 +1,5 @@
+/*
+  InfoPlist.strings — Russian
+*/
+"CFBundleDisplayName" = "Фоторедактор";
+"CFBundleName"        = "Фоторедактор";

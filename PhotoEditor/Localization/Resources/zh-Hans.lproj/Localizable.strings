@@ -1,0 +1,285 @@
+/*
+  Localizable.strings — Chinese, Simplified (简体中文)
+  PhotoEditor
+*/
+
+// MARK: - Common
+"common.ok"                         = "好";
+"common.cancel"                     = "取消";
+"common.done"                       = "完成";
+"common.save"                       = "保存";
+"common.share"                      = "分享";
+"common.download"                   = "下载";
+"common.try_again"                  = "重试";
+"common.retry"                      = "重试";
+"common.next"                       = "下一步";
+"common.success"                    = "成功";
+"common.settings"                   = "设置";
+"common.permission_required"        = "需要权限";
+"common.photo_permission_message"   = "请在“设置”中允许访问照片以使用此功能。";
+"common.generate_coin_message"      = "生成图片需要使用金币,请立即购买。";
+"common.no_internet"                = "无网络连接";
+"common.no_internet_title"          = "请检查您的网络连接";
+"common.data_not_available"         = "数据不可用。";
+"common.coming_soon"                = "敬请期待";
+"common.quality"                    = "画质";
+"common.choose_image_size"          = "选择图像尺寸:";
+"common.original_photo"             = "原始照片";
+"common.generated_photo"            = "生成的照片";
+"common.prompt"                     = "提示词";
+"common.choose_art_style"           = "选择艺术风格:";
+"common.style"                      = "风格";
+
+// MARK: - Tab Bar
+"tab_bar.home"                      = "首页";
+"tab_bar.discover"                  = "发现";
+"tab_bar.community"                 = "社区";
+"tab_bar.settings"                  = "设置";
+
+// MARK: - Settings
+"settings.title"                    = "设置";
+"settings.general"                  = "通用";
+"settings.applications"             = "应用";
+"settings.tell_a_friend"            = "推荐给好友";
+"settings.rate_us"                  = "给我们评分";
+"settings.contact_us"               = "联系我们";
+"settings.terms"                    = "条款和条件";
+"settings.privacy"                  = "隐私政策";
+"settings.be_premium"               = "成为高级会员";
+"settings.be_premium_description"   = "成为高级用户即可享受独家功能、无限使用和最佳应用体验。升级到高级版本以解锁高级功能,尽享应用的一切。";
+"settings.unlock_all"               = "解锁全部功能";
+"settings.mail_not_found_title"     = "未找到“邮件”应用";
+"settings.mail_not_found_message"   = "请配置电子邮件账户以发送支持请求。";
+"settings.language"                 = "语言";
+"settings.language_system"          = "系统默认";
+
+// MARK: - Home
+"home.photo_edit"                   = "编辑照片";
+"home.crop_photo"                   = "裁剪照片";
+"home.collage_photo"                = "拼贴照片";
+"home.ai_gen"                       = "AI 生成";
+"home.try"                          = "试试";
+"home.coin_format"                  = "%lld 金币";
+"home.trending"                     = "热门";
+"home.see_all"                      = "查看全部";
+
+// MARK: - Onboarding
+"onboard.slide1_title"              = "轻松便捷的照片编辑";
+"onboard.slide1_description"        = "借助专为简洁高效编辑打造的智能工具,在几秒内提升您的照片。";
+"onboard.slide2_title"              = "应用插画 AI 特效";
+"onboard.slide2_description"        = "用 AI 驱动的创意风格,将日常照片变成出彩的视觉作品。";
+"onboard.slide3_title"              = "替换与调整";
+"onboard.slide3_description"        = "用简单自然的控制项精细调节构图、平衡和细节。";
+"onboard.slide4_title"              = "肤色优化、细节与滤镜";
+"onboard.slide4_description"        = "通过富有表现力的叠加、增强和细节滤镜预设,让每张照片更具个性。";
+"onboard.slide5_title"              = "自信地试穿搭";
+"onboard.slide5_description"        = "编辑精美照片所需的一切,都在一处准备就绪。";
+"onboard.next"                      = "下一步";
+"onboard.get_started"               = "开始使用";
+"onboard.terms_agreement"           = "点击 **开始使用** 即表示同意我们的[隐私政策](sentinel://privacy)和[使用条款](sentinel://terms)。";
+
+// MARK: - Discover
+"discover.explore_tools"            = "探索工具";
+"discover.header_part1"             = "今天你想";
+"discover.header_part2"             = "创作";
+"discover.header_part3"             = "什么?";
+"discover.search_placeholder"       = "搜索工具";
+
+// MARK: - Discover Tool Cells
+"discover.tool.ai_image_editor.title"        = "AI 图像编辑器";
+"discover.tool.ai_image_editor.subtitle"     = "智能修图与编辑";
+"discover.tool.ai_image_generator.title"     = "AI 图像生成器";
+"discover.tool.ai_image_generator.subtitle"  = "文本生成图像";
+"discover.tool.ai_photo_style.title"         = "AI 照片风格";
+"discover.tool.ai_photo_style.subtitle"      = "几秒钟重新风格化";
+"discover.tool.ai_mockup_generator.title"    = "AI 样机生成器";
+"discover.tool.ai_mockup_generator.subtitle" = "产品样机";
+"discover.tool.image_upscaler.title"         = "图像放大";
+"discover.tool.image_upscaler.subtitle"      = "最高 ×4 分辨率";
+"discover.tool.background_remover.title"     = "去除背景";
+"discover.tool.background_remover.subtitle"  = "一键抠图";
+"discover.tool.ai_logo_creator.title"        = "AI Logo 创作器";
+"discover.tool.ai_logo_creator.subtitle"     = "几分钟打造品牌";
+
+// MARK: - Tool Actions
+"tool.action.generate"              = "生成";
+"tool.action.generating"            = "生成中...";
+"tool.action.try_it"                = "试一试!";
+"tool.action.reset"                 = "重置";
+"tool.action.upload"                = "上传";
+"tool.action.change_photo"          = "更换照片";
+
+// MARK: - Art Style
+"tool.art_style.realistic"          = "写实";
+"tool.art_style.illustration"       = "插画";
+"tool.art_style.3d_render"          = "3D 渲染";
+"tool.art_style.anime"              = "动漫";
+"tool.art_style.abstract"           = "抽象";
+
+// MARK: - Image Size
+"tool.image_size.square"            = "正方形";
+"tool.image_size.landscape"         = "横向";
+"tool.image_size.portrait"          = "纵向";
+"tool.image_size.square_2k"         = "2K 正方形";
+"tool.image_size.landscape_2k"      = "2K 横向";
+"tool.image_size.landscape_4k"      = "4K 横向";
+"tool.image_size.portrait_4k"       = "4K 纵向";
+
+// MARK: - Image Quality
+"tool.quality.low"                  = "低";
+"tool.quality.medium"               = "中";
+"tool.quality.high"                 = "高";
+
+// MARK: - Option Row Labels
+"tool.option.object"                = "对象";
+"tool.option.background"            = "背景";
+"tool.option.lighting"              = "光线";
+"tool.option.focus"                 = "焦点";
+
+// MARK: - Object Choice
+"tool.object.default"               = "默认";
+"tool.object.people"                = "人物";
+"tool.object.animal"                = "动物";
+"tool.object.nature_scenery"        = "自然/风景";
+"tool.object.object"                = "物体";
+"tool.object.architecture"          = "建筑";
+
+// MARK: - Background Choice
+"tool.background.default"           = "默认";
+"tool.background.plain"             = "纯色";
+"tool.background.animal"            = "动物";
+"tool.background.nature_scenery"    = "自然/风景";
+"tool.background.object"            = "物体";
+"tool.background.architecture"      = "建筑";
+
+// MARK: - Lighting Choice
+"tool.lighting.default"             = "默认";
+"tool.lighting.warm_tones"          = "暖色调";
+"tool.lighting.cool_tones"          = "冷色调";
+"tool.lighting.monochrome"          = "单色";
+"tool.lighting.natural"             = "自然光";
+
+// MARK: - Focus Choice
+"tool.focus.default"                = "默认";
+"tool.focus.blurred_background"     = "背景虚化";
+"tool.focus.highly_detailed"        = "高度细致";
+
+// MARK: - Logo Style
+"tool.logo_style.abstract"          = "抽象";
+"tool.logo_style.flashy"            = "炫酷";
+"tool.logo_style.minimal"           = "极简";
+"tool.logo_style.modern"            = "现代";
+"tool.logo_style.playful"           = "活泼";
+"tool.logo_style.tech"              = "科技";
+
+// MARK: - Color Labels
+"tool.color.primary"                = "主色";
+"tool.color.background"             = "背景色";
+
+// MARK: - AI Logo Creator
+"ai_logo.title"                     = "AI Logo 创作器";
+"ai_logo.placeholder"               = "生成的 Logo 将显示在这里";
+"ai_logo.prompt_optional"           = "提示词(可选):";
+"ai_logo.prompt_hint"               = "描述你的 Logo(例如:带有火箭的现代科技公司 Logo)。";
+
+// MARK: - AI Photo Style
+"ai_photo_style.title"              = "AI 照片风格";
+"ai_photo_style.empty_title"        = "上传一张照片以重新风格化";
+"ai_photo_style.empty_hint"         = "点击此处从相册中选择一张照片。风格化后的图片将显示在这里。";
+
+// MARK: - AI Image Generator (Text to Image)
+"ai_image_gen.title"                = "文本生成图像";
+"ai_image_gen.info_format"          = "生成的图像将显示在这里。每张生成图像消耗 %lld 金币。";
+"ai_image_gen.explain_photo"        = "描述你的照片";
+
+// MARK: - AI Mockup Generator
+"ai_mockup.title"                   = "AI 样机生成器";
+"ai_mockup.empty_title"             = "上传一张产品照片";
+"ai_mockup.empty_hint"              = "点击此处从相册中选择一张产品图。样机结果将显示在这里。";
+
+// MARK: - Image Upscaler
+"image_upscaler.title"              = "图像放大";
+"image_upscaler.empty_title"        = "上传一张图片以放大";
+"image_upscaler.empty_hint"         = "点击此处从相册中选择一张照片。增强后的图片将显示在这里。";
+
+// MARK: - Background Remover
+"bg_remover.title"                  = "去除背景";
+"bg_remover.empty_title"            = "上传一张图片以去除背景";
+"bg_remover.empty_hint"             = "点击此处从相册中选择一张照片。抠出的图片将显示在这里。";
+
+// MARK: - AI Image Editor
+"ai_image_editor.title"             = "编辑图像";
+"ai_image_editor.empty_title"       = "上传一张图像以编辑";
+"ai_image_editor.empty_hint"        = "点击此处从相册中选择一张照片。编辑后的图像将显示在这里。";
+"ai_image_editor.explain_edit"      = "描述你的编辑";
+"ai_image_editor.edit_hint"         = "描述你想如何编辑上传的图像。";
+
+// MARK: - Inspire
+"inspire.video_unavailable"         = "视频不可用";
+
+// MARK: - Spotlight
+"spotlight.try_style"               = "试试这个风格";
+
+// MARK: - Community
+"community.active_now_format"       = "在线 %lld";
+"community.copy"                    = "复制";
+"community.remix"                   = "再创作";
+"community.retry"                   = "重试";
+"community.prompt"                  = "提示词";
+
+// MARK: - Post
+"post.new_post"                     = "新帖子";
+"post.share"                        = "分享";
+"post.prompt_placeholder"           = "描述你用来创建这张图像的提示词";
+"post.upload_gallery"               = "从相册上传";
+"post.upload_hint"                  = "PNG、JPG,最大 20 MB";
+"post.replace"                      = "替换";
+"post.tags_placeholder"             = "添加标签(例如:赛博朋克、肖像)";
+"post.select_tags"                  = "选择标签";
+
+// MARK: - Coin
+"coin.buy_coins"                    = "购买金币";
+"coin.current_balance"              = "当前余额";
+"coin.amount_format"                = "%lld 金币";
+"coin.power_up_with"                = "加成";
+"coin.coins"                        = "金币";
+"coin.use_coins_description"        = "使用金币进行生成、放大与风格化创作。";
+"coin.expiry_note"                  = "金币不会过期。订阅有效期间,高级用户可随时使用金币。";
+
+// MARK: - Quick Access — Filters
+"quick_filters.title"               = "滤镜";
+"quick_filters.strength"            = "滤镜强度";
+
+// MARK: - Quick Access — Tune
+"quick_tune.title"                  = "调节";
+"quick_tune.reset_all"              = "全部重置";
+
+// MARK: - Editor
+"editor.title"                      = "编辑照片";
+"editor.image_saved_message"        = "图片已保存到相册!";
+
+// MARK: - Editor Toolbar Tools
+"editor.tool.filters"               = "滤镜";
+"editor.tool.crop"                  = "裁剪";
+"editor.tool.text"                  = "文字";
+"editor.tool.contrast"              = "对比度";
+"editor.tool.blur_pixel"            = "模糊&像素";
+"editor.tool.stickers"              = "贴纸";
+"editor.tool.replace"               = "替换";
+"editor.tool.rotate"                = "旋转";
+"editor.tool.flip"                  = "翻转";
+"editor.tool.mirror"                = "镜像";
+
+// MARK: - Tune Adjustments
+"tune.brightness"                   = "亮度";
+"tune.saturation"                   = "饱和度";
+"tune.contrast"                     = "对比度";
+
+// MARK: - Retry
+"retry.title"                       = "重试";
+"retry.generated_placeholder"       = "生成的图像将显示在这里。";
+
+// MARK: - Try Style
+"try_style.title"                   = "试试风格";
+"try_style.empty_title"             = "上传一张照片以重新风格化";
+"try_style.empty_hint"              = "点击此处从相册中选择一张照片。风格化后的图片将显示在这里。";

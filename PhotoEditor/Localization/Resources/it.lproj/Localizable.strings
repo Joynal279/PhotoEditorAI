@@ -1,0 +1,285 @@
+/*
+  Localizable.strings — Italian (Italiano)
+  PhotoEditor
+*/
+
+// MARK: - Common
+"common.ok"                         = "OK";
+"common.cancel"                     = "Annulla";
+"common.done"                       = "Fatto";
+"common.save"                       = "Salva";
+"common.share"                      = "Condividi";
+"common.download"                   = "Scarica";
+"common.try_again"                  = "Riprova";
+"common.retry"                      = "Riprova";
+"common.next"                       = "Avanti";
+"common.success"                    = "Completato";
+"common.settings"                   = "Impostazioni";
+"common.permission_required"        = "Autorizzazione richiesta";
+"common.photo_permission_message"   = "Abilita l'accesso alle foto in Impostazioni per usare questa funzione.";
+"common.generate_coin_message"      = "Generare un'immagine costa monete. Acquistane ora.";
+"common.no_internet"                = "Nessuna connessione Internet";
+"common.no_internet_title"          = "Controlla la tua connessione Internet";
+"common.data_not_available"         = "Dati non disponibili.";
+"common.coming_soon"                = "In arrivo";
+"common.quality"                    = "Qualità";
+"common.choose_image_size"          = "Scegli la dimensione dell'immagine:";
+"common.original_photo"             = "Foto originale";
+"common.generated_photo"            = "Foto generata";
+"common.prompt"                     = "Prompt";
+"common.choose_art_style"           = "Scegli uno stile artistico:";
+"common.style"                      = "Stile";
+
+// MARK: - Tab Bar
+"tab_bar.home"                      = "Home";
+"tab_bar.discover"                  = "Esplora";
+"tab_bar.community"                 = "Community";
+"tab_bar.settings"                  = "Impostazioni";
+
+// MARK: - Settings
+"settings.title"                    = "Impostazioni";
+"settings.general"                  = "Generali";
+"settings.applications"             = "Applicazioni";
+"settings.tell_a_friend"            = "Consiglia a un amico";
+"settings.rate_us"                  = "Valutaci";
+"settings.contact_us"               = "Contattaci";
+"settings.terms"                    = "Termini e condizioni";
+"settings.privacy"                  = "Informativa sulla privacy";
+"settings.be_premium"               = "Diventa Premium";
+"settings.be_premium_description"   = "Diventa utente Premium e accedi a funzioni esclusive, utilizzo illimitato e la migliore esperienza dell'app. Passa a Premium per sbloccare funzioni avanzate e goderti tutto ciò che l'app offre.";
+"settings.unlock_all"               = "Sblocca tutte le funzioni";
+"settings.mail_not_found_title"     = "App Mail non trovata";
+"settings.mail_not_found_message"   = "Configura un account email per inviare richieste di assistenza.";
+"settings.language"                 = "Lingua";
+"settings.language_system"          = "Predefinita di sistema";
+
+// MARK: - Home
+"home.photo_edit"                   = "Modifica foto";
+"home.crop_photo"                   = "Ritaglia foto";
+"home.collage_photo"                = "Collage di foto";
+"home.ai_gen"                       = "Generazione IA";
+"home.try"                          = "Prova";
+"home.coin_format"                  = "%lld monete";
+"home.trending"                     = "In tendenza";
+"home.see_all"                      = "Vedi tutto";
+
+// MARK: - Onboarding
+"onboard.slide1_title"              = "Modifica foto facile e senza sforzo";
+"onboard.slide1_description"        = "Migliora gli scatti in pochi secondi con strumenti intelligenti pensati per un editing pulito e veloce.";
+"onboard.slide2_title"              = "Applica effetti IA in stile illustrazione";
+"onboard.slide2_description"        = "Trasforma le foto di tutti i giorni in immagini d'effetto con stili creativi basati sull'IA.";
+"onboard.slide3_title"              = "Scambia e regola con un tocco";
+"onboard.slide3_description"        = "Perfeziona inquadratura, bilanciamento e dettagli con comandi semplici e naturali.";
+"onboard.slide4_title"              = "Pelle, dettagli e filtri";
+"onboard.slide4_description"        = "Personalizza ogni immagine con sovrapposizioni espressive, miglioramenti e preset di filtri.";
+"onboard.slide5_title"              = "Prova outfit con sicurezza";
+"onboard.slide5_description"        = "Tutto ciò che serve per modificare foto bellissime è pronto in un unico posto.";
+"onboard.next"                      = "Avanti";
+"onboard.get_started"               = "Inizia";
+"onboard.terms_agreement"           = "Toccando **Inizia** accetti la nostra [Privacy](sentinel://privacy) e i [Termini](sentinel://terms).";
+
+// MARK: - Discover
+"discover.explore_tools"            = "Esplora gli strumenti";
+"discover.header_part1"             = "Cosa creerai";
+"discover.header_part2"             = "crea";
+"discover.header_part3"             = "oggi?";
+"discover.search_placeholder"       = "Cerca strumenti";
+
+// MARK: - Discover Tool Cells
+"discover.tool.ai_image_editor.title"        = "Editor di immagini IA";
+"discover.tool.ai_image_editor.subtitle"     = "Ritocco e modifica intelligenti";
+"discover.tool.ai_image_generator.title"     = "Generatore di immagini IA";
+"discover.tool.ai_image_generator.subtitle"  = "Da testo a immagine";
+"discover.tool.ai_photo_style.title"         = "Stile foto IA";
+"discover.tool.ai_photo_style.subtitle"      = "Restilizza in pochi secondi";
+"discover.tool.ai_mockup_generator.title"    = "Generatore di mockup IA";
+"discover.tool.ai_mockup_generator.subtitle" = "Mockup di prodotti";
+"discover.tool.image_upscaler.title"         = "Upscaler immagini";
+"discover.tool.image_upscaler.subtitle"      = "Fino a ×4 di risoluzione";
+"discover.tool.background_remover.title"     = "Rimozione sfondo";
+"discover.tool.background_remover.subtitle"  = "Ritaglio con un tap";
+"discover.tool.ai_logo_creator.title"        = "Creatore di logo IA";
+"discover.tool.ai_logo_creator.subtitle"     = "Brand in pochi minuti";
+
+// MARK: - Tool Actions
+"tool.action.generate"              = "Genera";
+"tool.action.generating"            = "Generazione...";
+"tool.action.try_it"                = "Provalo!";
+"tool.action.reset"                 = "Reimposta";
+"tool.action.upload"                = "Carica";
+"tool.action.change_photo"          = "Cambia foto";
+
+// MARK: - Art Style
+"tool.art_style.realistic"          = "Realistico";
+"tool.art_style.illustration"       = "Illustrazione";
+"tool.art_style.3d_render"          = "Render 3D";
+"tool.art_style.anime"              = "Anime";
+"tool.art_style.abstract"           = "Astratto";
+
+// MARK: - Image Size
+"tool.image_size.square"            = "Quadrato";
+"tool.image_size.landscape"         = "Orizzontale";
+"tool.image_size.portrait"          = "Verticale";
+"tool.image_size.square_2k"         = "Quadrato 2K";
+"tool.image_size.landscape_2k"      = "Orizzontale 2K";
+"tool.image_size.landscape_4k"      = "Orizzontale 4K";
+"tool.image_size.portrait_4k"       = "Verticale 4K";
+
+// MARK: - Image Quality
+"tool.quality.low"                  = "Bassa";
+"tool.quality.medium"               = "Media";
+"tool.quality.high"                 = "Alta";
+
+// MARK: - Option Row Labels
+"tool.option.object"                = "Oggetto";
+"tool.option.background"            = "Sfondo";
+"tool.option.lighting"              = "Illuminazione";
+"tool.option.focus"                 = "Messa a fuoco";
+
+// MARK: - Object Choice
+"tool.object.default"               = "Predefinito";
+"tool.object.people"                = "Persone";
+"tool.object.animal"                = "Animale";
+"tool.object.nature_scenery"        = "Natura/Paesaggio";
+"tool.object.object"                = "Oggetto";
+"tool.object.architecture"          = "Architettura";
+
+// MARK: - Background Choice
+"tool.background.default"           = "Predefinito";
+"tool.background.plain"             = "Semplice";
+"tool.background.animal"            = "Animale";
+"tool.background.nature_scenery"    = "Natura/Paesaggio";
+"tool.background.object"            = "Oggetto";
+"tool.background.architecture"      = "Architettura";
+
+// MARK: - Lighting Choice
+"tool.lighting.default"             = "Predefinita";
+"tool.lighting.warm_tones"          = "Toni caldi";
+"tool.lighting.cool_tones"          = "Toni freddi";
+"tool.lighting.monochrome"          = "Monocromatica";
+"tool.lighting.natural"             = "Naturale";
+
+// MARK: - Focus Choice
+"tool.focus.default"                = "Predefinito";
+"tool.focus.blurred_background"     = "Sfondo sfocato";
+"tool.focus.highly_detailed"        = "Molto dettagliato";
+
+// MARK: - Logo Style
+"tool.logo_style.abstract"          = "Astratto";
+"tool.logo_style.flashy"            = "Vistoso";
+"tool.logo_style.minimal"           = "Minimale";
+"tool.logo_style.modern"            = "Moderno";
+"tool.logo_style.playful"           = "Giocoso";
+"tool.logo_style.tech"              = "Tech";
+
+// MARK: - Color Labels
+"tool.color.primary"                = "Colore principale";
+"tool.color.background"             = "Colore di sfondo";
+
+// MARK: - AI Logo Creator
+"ai_logo.title"                     = "Creatore di logo IA";
+"ai_logo.placeholder"               = "Il logo generato apparirà qui";
+"ai_logo.prompt_optional"           = "Prompt (opzionale):";
+"ai_logo.prompt_hint"               = "Descrivi il tuo logo (es. logo di un'azienda tech moderna con un razzo).";
+
+// MARK: - AI Photo Style
+"ai_photo_style.title"              = "Stile foto IA";
+"ai_photo_style.empty_title"        = "Carica una foto da restilizzare";
+"ai_photo_style.empty_hint"         = "Tocca qui per scegliere una foto dalla galleria. La tua immagine stilizzata apparirà qui.";
+
+// MARK: - AI Image Generator (Text to Image)
+"ai_image_gen.title"                = "Da testo a immagine";
+"ai_image_gen.info_format"          = "L'immagine generata apparirà qui. Ogni immagine generata costa %lld monete.";
+"ai_image_gen.explain_photo"        = "Descrivi la tua foto";
+
+// MARK: - AI Mockup Generator
+"ai_mockup.title"                   = "Generatore di mockup IA";
+"ai_mockup.empty_title"             = "Carica una foto di prodotto";
+"ai_mockup.empty_hint"              = "Tocca qui per scegliere un'immagine prodotto dalla galleria. Il mockup apparirà qui.";
+
+// MARK: - Image Upscaler
+"image_upscaler.title"              = "Upscaler immagini";
+"image_upscaler.empty_title"        = "Carica un'immagine da migliorare";
+"image_upscaler.empty_hint"         = "Tocca qui per scegliere una foto dalla galleria. L'immagine migliorata apparirà qui.";
+
+// MARK: - Background Remover
+"bg_remover.title"                  = "Rimozione sfondo";
+"bg_remover.empty_title"            = "Carica un'immagine per rimuovere lo sfondo";
+"bg_remover.empty_hint"             = "Tocca qui per scegliere una foto dalla galleria. L'immagine ritagliata apparirà qui.";
+
+// MARK: - AI Image Editor
+"ai_image_editor.title"             = "Modifica immagine";
+"ai_image_editor.empty_title"       = "Carica un'immagine da modificare";
+"ai_image_editor.empty_hint"        = "Tocca qui per scegliere una foto dalla galleria. L'immagine modificata apparirà qui.";
+"ai_image_editor.explain_edit"      = "Descrivi la modifica";
+"ai_image_editor.edit_hint"         = "Descrivi come vuoi modificare l'immagine caricata.";
+
+// MARK: - Inspire
+"inspire.video_unavailable"         = "Video non disponibile";
+
+// MARK: - Spotlight
+"spotlight.try_style"               = "Prova questo stile";
+
+// MARK: - Community
+"community.active_now_format"       = "Attivi ora %lld";
+"community.copy"                    = "Copia";
+"community.remix"                   = "Remix";
+"community.retry"                   = "Riprova";
+"community.prompt"                  = "Prompt";
+
+// MARK: - Post
+"post.new_post"                     = "Nuovo post";
+"post.share"                        = "Condividi";
+"post.prompt_placeholder"           = "Descrivi il prompt usato per creare questa immagine";
+"post.upload_gallery"               = "Carica dalla galleria";
+"post.upload_hint"                  = "PNG, JPG fino a 20 MB";
+"post.replace"                      = "Sostituisci";
+"post.tags_placeholder"             = "Aggiungi tag (es. cyberpunk, ritratto)";
+"post.select_tags"                  = "Seleziona tag";
+
+// MARK: - Coin
+"coin.buy_coins"                    = "Acquista monete";
+"coin.current_balance"              = "Saldo attuale";
+"coin.amount_format"                = "%lld monete";
+"coin.power_up_with"                = "Potenziati con";
+"coin.coins"                        = "monete";
+"coin.use_coins_description"        = "Usa le monete per generare, migliorare e stilizzare le creazioni.";
+"coin.expiry_note"                  = "Le monete non scadono. Gli utenti Premium possono usarle in qualsiasi momento finché l'abbonamento è attivo.";
+
+// MARK: - Quick Access — Filters
+"quick_filters.title"               = "Filtri";
+"quick_filters.strength"            = "Intensità del filtro";
+
+// MARK: - Quick Access — Tune
+"quick_tune.title"                  = "Regola";
+"quick_tune.reset_all"              = "Reimposta tutto";
+
+// MARK: - Editor
+"editor.title"                      = "Modifica foto";
+"editor.image_saved_message"        = "Immagine salvata nella galleria!";
+
+// MARK: - Editor Toolbar Tools
+"editor.tool.filters"               = "Filtri";
+"editor.tool.crop"                  = "Ritaglia";
+"editor.tool.text"                  = "Testo";
+"editor.tool.contrast"              = "Contrasto";
+"editor.tool.blur_pixel"            = "Sfocatura&Pixel";
+"editor.tool.stickers"              = "Sticker";
+"editor.tool.replace"               = "Sostituisci";
+"editor.tool.rotate"                = "Ruota";
+"editor.tool.flip"                  = "Capovolgi";
+"editor.tool.mirror"                = "Specchio";
+
+// MARK: - Tune Adjustments
+"tune.brightness"                   = "Luminosità";
+"tune.saturation"                   = "Saturazione";
+"tune.contrast"                     = "Contrasto";
+
+// MARK: - Retry
+"retry.title"                       = "Riprova";
+"retry.generated_placeholder"       = "L'immagine generata apparirà qui.";
+
+// MARK: - Try Style
+"try_style.title"                   = "Prova uno stile";
+"try_style.empty_title"             = "Carica una foto da restilizzare";
+"try_style.empty_hint"              = "Tocca qui per scegliere una foto dalla galleria. La tua immagine stilizzata apparirà qui.";

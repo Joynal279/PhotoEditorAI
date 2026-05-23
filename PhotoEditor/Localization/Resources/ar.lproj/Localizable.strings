@@ -1,0 +1,285 @@
+/*
+  Localizable.strings — Arabic (العربية)
+  PhotoEditor
+*/
+
+// MARK: - Common
+"common.ok"                         = "موافق";
+"common.cancel"                     = "إلغاء";
+"common.done"                       = "تم";
+"common.save"                       = "حفظ";
+"common.share"                      = "مشاركة";
+"common.download"                   = "تنزيل";
+"common.try_again"                  = "حاول مرة أخرى";
+"common.retry"                      = "إعادة المحاولة";
+"common.next"                       = "التالي";
+"common.success"                    = "تم بنجاح";
+"common.settings"                   = "الإعدادات";
+"common.permission_required"        = "الإذن مطلوب";
+"common.photo_permission_message"   = "يرجى تمكين الوصول إلى الصور في الإعدادات لاستخدام هذه الميزة.";
+"common.generate_coin_message"      = "يستهلك إنشاء الصورة عملات. اشترِ المزيد الآن.";
+"common.no_internet"                = "لا يوجد اتصال بالإنترنت";
+"common.no_internet_title"          = "يرجى التحقق من اتصالك بالإنترنت";
+"common.data_not_available"         = "البيانات غير متاحة.";
+"common.coming_soon"                = "قريباً";
+"common.quality"                    = "الجودة";
+"common.choose_image_size"          = "اختر حجم الصورة:";
+"common.original_photo"             = "الصورة الأصلية";
+"common.generated_photo"            = "الصورة المُنشأة";
+"common.prompt"                     = "الوصف";
+"common.choose_art_style"           = "اختر نمطاً فنياً:";
+"common.style"                      = "النمط";
+
+// MARK: - Tab Bar
+"tab_bar.home"                      = "الرئيسية";
+"tab_bar.discover"                  = "استكشف";
+"tab_bar.community"                 = "المجتمع";
+"tab_bar.settings"                  = "الإعدادات";
+
+// MARK: - Settings
+"settings.title"                    = "الإعدادات";
+"settings.general"                  = "عام";
+"settings.applications"             = "التطبيقات";
+"settings.tell_a_friend"            = "أخبر صديقاً";
+"settings.rate_us"                  = "قيّمنا";
+"settings.contact_us"               = "تواصل معنا";
+"settings.terms"                    = "الشروط والأحكام";
+"settings.privacy"                  = "سياسة الخصوصية";
+"settings.be_premium"               = "كن عضواً مميزاً";
+"settings.be_premium_description"   = "كن مستخدماً مميزاً واحصل على ميزات حصرية، واستخدام غير محدود، وأفضل تجربة للتطبيق. ارتقِ إلى الإصدار المميز لفتح الميزات المتقدمة والاستمتاع بكل ما يقدمه التطبيق.";
+"settings.unlock_all"               = "فتح جميع الميزات";
+"settings.mail_not_found_title"     = "لم يتم العثور على تطبيق البريد";
+"settings.mail_not_found_message"   = "يرجى إعداد حساب بريد إلكتروني لإرسال طلبات الدعم.";
+"settings.language"                 = "اللغة";
+"settings.language_system"          = "افتراضي النظام";
+
+// MARK: - Home
+"home.photo_edit"                   = "تحرير الصورة";
+"home.crop_photo"                   = "اقتصاص الصورة";
+"home.collage_photo"                = "صور مجمعة";
+"home.ai_gen"                       = "إنشاء بالذكاء الاصطناعي";
+"home.try"                          = "جرّب";
+"home.coin_format"                  = "%lld عملة";
+"home.trending"                     = "الرائج";
+"home.see_all"                      = "عرض الكل";
+
+// MARK: - Onboarding
+"onboard.slide1_title"              = "تحرير الصور بسهولة وبلا جهد";
+"onboard.slide1_description"        = "حسّن صورك في ثوانٍ بأدوات ذكية مصممة للتحرير النظيف والسريع.";
+"onboard.slide2_title"              = "طبّق تأثيرات الذكاء الاصطناعي الفنية";
+"onboard.slide2_description"        = "حوّل الصور اليومية إلى أعمال بصرية مميزة بأنماط إبداعية مدعومة بالذكاء الاصطناعي.";
+"onboard.slide3_title"              = "بدّل وعدّل بسهولة";
+"onboard.slide3_description"        = "اضبط التأطير والتوازن والتفاصيل بأدوات بسيطة تشعرك بالطبيعية.";
+"onboard.slide4_title"              = "تحسين البشرة والتفاصيل والمرشحات";
+"onboard.slide4_description"        = "خصّص كل صورة بطبقات تعبيرية وتحسينات ومرشحات تفاصيل جاهزة.";
+"onboard.slide5_title"              = "جرّب الإطلالات بثقة";
+"onboard.slide5_description"        = "كل ما تحتاجه لتحرير صور جميلة جاهز لك في مكان واحد.";
+"onboard.next"                      = "التالي";
+"onboard.get_started"               = "ابدأ الآن";
+"onboard.terms_agreement"           = "بالضغط على **ابدأ الآن** فإنك توافق على [سياسة الخصوصية](sentinel://privacy) و[الشروط](sentinel://terms).";
+
+// MARK: - Discover
+"discover.explore_tools"            = "استكشف الأدوات";
+"discover.header_part1"             = "ماذا ستصنع";
+"discover.header_part2"             = "أنشئ";
+"discover.header_part3"             = "اليوم؟";
+"discover.search_placeholder"       = "ابحث عن الأدوات";
+
+// MARK: - Discover Tool Cells
+"discover.tool.ai_image_editor.title"        = "محرر الصور بالذكاء الاصطناعي";
+"discover.tool.ai_image_editor.subtitle"     = "تنقيح وتحرير ذكي";
+"discover.tool.ai_image_generator.title"     = "مولّد الصور بالذكاء الاصطناعي";
+"discover.tool.ai_image_generator.subtitle"  = "النص إلى صورة";
+"discover.tool.ai_photo_style.title"         = "نمط الصور بالذكاء الاصطناعي";
+"discover.tool.ai_photo_style.subtitle"      = "إعادة تنسيق في ثوانٍ";
+"discover.tool.ai_mockup_generator.title"    = "مولّد النماذج بالذكاء الاصطناعي";
+"discover.tool.ai_mockup_generator.subtitle" = "نماذج المنتجات";
+"discover.tool.image_upscaler.title"         = "تكبير الصور";
+"discover.tool.image_upscaler.subtitle"      = "حتى دقة ×4";
+"discover.tool.background_remover.title"     = "إزالة الخلفية";
+"discover.tool.background_remover.subtitle"  = "قص بنقرة واحدة";
+"discover.tool.ai_logo_creator.title"        = "منشئ الشعارات بالذكاء الاصطناعي";
+"discover.tool.ai_logo_creator.subtitle"     = "علامتك التجارية في دقائق";
+
+// MARK: - Tool Actions
+"tool.action.generate"              = "إنشاء";
+"tool.action.generating"            = "جارٍ الإنشاء...";
+"tool.action.try_it"                = "جرّبها!";
+"tool.action.reset"                 = "إعادة تعيين";
+"tool.action.upload"                = "رفع";
+"tool.action.change_photo"          = "تغيير الصورة";
+
+// MARK: - Art Style
+"tool.art_style.realistic"          = "واقعي";
+"tool.art_style.illustration"       = "رسم توضيحي";
+"tool.art_style.3d_render"          = "عرض ثلاثي الأبعاد";
+"tool.art_style.anime"              = "أنيمي";
+"tool.art_style.abstract"           = "تجريدي";
+
+// MARK: - Image Size
+"tool.image_size.square"            = "مربع";
+"tool.image_size.landscape"         = "أفقي";
+"tool.image_size.portrait"          = "عمودي";
+"tool.image_size.square_2k"         = "مربع 2K";
+"tool.image_size.landscape_2k"      = "أفقي 2K";
+"tool.image_size.landscape_4k"      = "أفقي 4K";
+"tool.image_size.portrait_4k"       = "عمودي 4K";
+
+// MARK: - Image Quality
+"tool.quality.low"                  = "منخفضة";
+"tool.quality.medium"               = "متوسطة";
+"tool.quality.high"                 = "عالية";
+
+// MARK: - Option Row Labels
+"tool.option.object"                = "العنصر";
+"tool.option.background"            = "الخلفية";
+"tool.option.lighting"              = "الإضاءة";
+"tool.option.focus"                 = "التركيز";
+
+// MARK: - Object Choice
+"tool.object.default"               = "افتراضي";
+"tool.object.people"                = "أشخاص";
+"tool.object.animal"                = "حيوان";
+"tool.object.nature_scenery"        = "طبيعة/منظر";
+"tool.object.object"                = "جسم";
+"tool.object.architecture"          = "عمارة";
+
+// MARK: - Background Choice
+"tool.background.default"           = "افتراضي";
+"tool.background.plain"             = "بسيط";
+"tool.background.animal"            = "حيوان";
+"tool.background.nature_scenery"    = "طبيعة/منظر";
+"tool.background.object"            = "جسم";
+"tool.background.architecture"      = "عمارة";
+
+// MARK: - Lighting Choice
+"tool.lighting.default"             = "افتراضي";
+"tool.lighting.warm_tones"          = "ألوان دافئة";
+"tool.lighting.cool_tones"          = "ألوان باردة";
+"tool.lighting.monochrome"          = "أحادي اللون";
+"tool.lighting.natural"             = "طبيعي";
+
+// MARK: - Focus Choice
+"tool.focus.default"                = "افتراضي";
+"tool.focus.blurred_background"     = "خلفية مموهة";
+"tool.focus.highly_detailed"        = "تفاصيل عالية";
+
+// MARK: - Logo Style
+"tool.logo_style.abstract"          = "تجريدي";
+"tool.logo_style.flashy"            = "لافت";
+"tool.logo_style.minimal"           = "بسيط";
+"tool.logo_style.modern"            = "عصري";
+"tool.logo_style.playful"           = "مرح";
+"tool.logo_style.tech"              = "تقني";
+
+// MARK: - Color Labels
+"tool.color.primary"                = "اللون الرئيسي";
+"tool.color.background"             = "لون الخلفية";
+
+// MARK: - AI Logo Creator
+"ai_logo.title"                     = "منشئ الشعارات بالذكاء الاصطناعي";
+"ai_logo.placeholder"               = "سيظهر الشعار المُنشأ هنا";
+"ai_logo.prompt_optional"           = "الوصف (اختياري):";
+"ai_logo.prompt_hint"               = "صف شعارك (مثال: شعار شركة تقنية حديثة مع صاروخ).";
+
+// MARK: - AI Photo Style
+"ai_photo_style.title"              = "نمط الصور بالذكاء الاصطناعي";
+"ai_photo_style.empty_title"        = "ارفع صورة لإعادة تنسيقها";
+"ai_photo_style.empty_hint"         = "اضغط هنا لاختيار صورة من معرضك. ستظهر صورتك المنسقة هنا.";
+
+// MARK: - AI Image Generator (Text to Image)
+"ai_image_gen.title"                = "النص إلى صورة";
+"ai_image_gen.info_format"          = "ستظهر الصورة المُنشأة هنا. كل صورة مُنشأة تكلف %lld عملة.";
+"ai_image_gen.explain_photo"        = "صِف صورتك";
+
+// MARK: - AI Mockup Generator
+"ai_mockup.title"                   = "منشئ النماذج التوضيحية بالذكاء الاصطناعي";
+"ai_mockup.empty_title"             = "ارفع صورة منتج";
+"ai_mockup.empty_hint"              = "اضغط هنا لاختيار صورة منتج من معرضك. ستظهر نتيجة النموذج هنا.";
+
+// MARK: - Image Upscaler
+"image_upscaler.title"              = "تكبير الصور";
+"image_upscaler.empty_title"        = "ارفع صورة لتكبيرها";
+"image_upscaler.empty_hint"         = "اضغط هنا لاختيار صورة من معرضك. ستظهر صورتك المحسّنة هنا.";
+
+// MARK: - Background Remover
+"bg_remover.title"                  = "إزالة الخلفية";
+"bg_remover.empty_title"            = "ارفع صورة لإزالة خلفيتها";
+"bg_remover.empty_hint"             = "اضغط هنا لاختيار صورة من معرضك. ستظهر الصورة المقتصة هنا.";
+
+// MARK: - AI Image Editor
+"ai_image_editor.title"             = "تحرير الصورة";
+"ai_image_editor.empty_title"       = "ارفع صورة لتحريرها";
+"ai_image_editor.empty_hint"        = "اضغط هنا لاختيار صورة من معرضك. ستظهر صورتك المحرّرة هنا.";
+"ai_image_editor.explain_edit"      = "صِف التعديل المطلوب";
+"ai_image_editor.edit_hint"         = "صف كيف ترغب في تحرير الصورة المرفوعة.";
+
+// MARK: - Inspire
+"inspire.video_unavailable"         = "الفيديو غير متاح";
+
+// MARK: - Spotlight
+"spotlight.try_style"               = "جرّب هذا النمط";
+
+// MARK: - Community
+"community.active_now_format"       = "نشط الآن %lld";
+"community.copy"                    = "نسخ";
+"community.remix"                   = "إعادة مزج";
+"community.retry"                   = "إعادة المحاولة";
+"community.prompt"                  = "الوصف";
+
+// MARK: - Post
+"post.new_post"                     = "منشور جديد";
+"post.share"                        = "مشاركة";
+"post.prompt_placeholder"           = "صِف الوصف الذي استخدمته لإنشاء هذه الصورة";
+"post.upload_gallery"               = "ارفع من المعرض";
+"post.upload_hint"                  = "PNG، JPG حتى 20 ميغابايت";
+"post.replace"                      = "استبدال";
+"post.tags_placeholder"             = "أضف وسوماً (مثال: سايبربانك، صورة شخصية)";
+"post.select_tags"                  = "اختر الوسوم";
+
+// MARK: - Coin
+"coin.buy_coins"                    = "شراء العملات";
+"coin.current_balance"              = "الرصيد الحالي";
+"coin.amount_format"                = "%lld عملة";
+"coin.power_up_with"                = "اشحن طاقتك بـ";
+"coin.coins"                        = "عملات";
+"coin.use_coins_description"        = "استخدم العملات لإنشاء وتكبير وتنسيق الإبداعات.";
+"coin.expiry_note"                  = "العملات لا تنتهي صلاحيتها. يمكن للمستخدمين المميزين استخدام عملاتهم في أي وقت طالما اشتراكهم نشط.";
+
+// MARK: - Quick Access — Filters
+"quick_filters.title"               = "المرشحات";
+"quick_filters.strength"            = "شدة المرشح";
+
+// MARK: - Quick Access — Tune
+"quick_tune.title"                  = "ضبط";
+"quick_tune.reset_all"              = "إعادة تعيين الكل";
+
+// MARK: - Editor
+"editor.title"                      = "تحرير الصورة";
+"editor.image_saved_message"        = "تم حفظ الصورة في المعرض!";
+
+// MARK: - Editor Toolbar Tools
+"editor.tool.filters"               = "الفلاتر";
+"editor.tool.crop"                  = "اقتصاص";
+"editor.tool.text"                  = "نص";
+"editor.tool.contrast"              = "تباين";
+"editor.tool.blur_pixel"            = "ضبابية وبكسلات";
+"editor.tool.stickers"              = "ملصقات";
+"editor.tool.replace"               = "استبدال";
+"editor.tool.rotate"                = "تدوير";
+"editor.tool.flip"                  = "قلب";
+"editor.tool.mirror"                = "عكس";
+
+// MARK: - Tune Adjustments
+"tune.brightness"                   = "السطوع";
+"tune.saturation"                   = "التشبع";
+"tune.contrast"                     = "التباين";
+
+// MARK: - Retry
+"retry.title"                       = "إعادة المحاولة";
+"retry.generated_placeholder"       = "ستظهر الصورة المُنشأة هنا.";
+
+// MARK: - Try Style
+"try_style.title"                   = "جرّب نمطاً";
+"try_style.empty_title"             = "ارفع صورة لإعادة تنسيقها";
+"try_style.empty_hint"              = "اضغط هنا لاختيار صورة من معرضك. ستظهر صورتك المنسقة هنا.";
